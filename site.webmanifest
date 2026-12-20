@@ -1,13 +1,13 @@
 {
   "name": "LashMuse",
   "short_name": "LashMuse",
-  "description": "Virtual eyelash and colored contact lens styling for iPhone.",
+  "description": "Virtual lash try-on and DIY lash placement guide for iPhone and iPad.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "minimal-ui",
-  "background_color": "#080709",
-  "theme_color": "#080709",
+  "background_color": "#211714",
+  "theme_color": "#211714",
   "icons": [
     {
       "src": "/favicon.svg",
